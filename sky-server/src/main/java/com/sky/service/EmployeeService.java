@@ -31,4 +31,12 @@ public interface EmployeeService {
      */
     @ApiOperation("员工分页查询")
     PageResult pageQuery(EmployeePageQueryDTO employeePageQueryDTO);
+
+
+    /**
+     *
+     * @param status
+     * @param id
+     */
+    void enableOrDisable(Integer status, Long id);
 }

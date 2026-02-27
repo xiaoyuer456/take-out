@@ -75,6 +75,7 @@ public class WebMvcConfiguration extends WebMvcConfigurationSupport {
         registry.addResourceHandler("/webjars/**").addResourceLocations("classpath:/META-INF/resources/webjars/");
     }
 
+
     /**
      * 扩展Spring MVC的消息转换器，用于将Java对象转换为JSON格式
      */
