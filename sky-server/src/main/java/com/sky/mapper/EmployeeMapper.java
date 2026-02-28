@@ -19,6 +19,7 @@ public interface EmployeeMapper {
     @Select("select * from employee where username = #{username}")
     Employee getByUsername(String username);
 
+
     /**
      * 新增员工
      * @param employee
@@ -27,6 +28,7 @@ public interface EmployeeMapper {
             "values(#{username}, #{name}, #{phone}, #{sex}, #{idNumber}, #{password}, #{createTime}, #{updateTime}, #{createUser}, #{updateUser})")
     void insert(Employee employee);
 
+
     /**
      * 分页查询员工
      * @param employeePageQueryDTO
@@ -34,9 +36,19 @@ public interface EmployeeMapper {
      */
     Page<Employee> pageQuery(EmployeePageQueryDTO employeePageQueryDTO);
 
+
      /**
       * 更新员工信息
       * @param employee
       */
     void update(Employee employee);
+
+
+     /**
+      * 根据id查询员工
+      * @param id
+      * @return
+      */
+    @Select("select * from employee where id = #{id}")
+    Employee getById(Long id);
 }
