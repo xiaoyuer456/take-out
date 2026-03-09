@@ -38,6 +38,7 @@ public interface EmployeeService {
      * @param status
      * @param id
      */
+    @ApiOperation("启用禁用员工账号")
     void enableOrDisable(Integer status, Long id);
 
      /**
