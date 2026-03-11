@@ -30,18 +30,18 @@ public interface DishService {
      * 批量删除菜品
      * @param ids
      */
-    void deleteBatch(List<Long> ids);
+    public void deleteBatch(List<Long> ids);
 
     /**
      * 根据id查询菜品和对应的口味
      * @param id
      * @return
      */
-    DishVO getByIdWithFlavor(Long id);
+     public DishVO getByIdWithFlavor(Long id);
 
     /**
      * 修改菜品和口味数据
      * @param dishDTO
      */
-    void updateWithFlavor(DishDTO dishDTO);
+     public void updateWithFlavor(DishDTO dishDTO);
 }

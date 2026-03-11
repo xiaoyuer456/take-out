@@ -79,7 +79,7 @@ public class DishController {
      */
     @ApiOperation("根据id查询菜品和对应的口味")
     @GetMapping("/{id}")
-    public Result<DishVO> getById(@PathVariable Long id){
+    public Result<DishVO> getByIdWithFlavor(@PathVariable Long id){
         log.info("根据id查询菜品和对应的口味：{}", id);
         DishVO dishVO = dishService.getByIdWithFlavor(id);
         return Result.success(dishVO);
@@ -92,7 +92,7 @@ public class DishController {
      */
     @ApiOperation("修改菜品")
     @PutMapping
-    public Result update(@RequestBody DishDTO dishDTO){
+    public Result updateWithFlavor(@RequestBody DishDTO dishDTO){
         log.info("修改菜品：{}", dishDTO);
         dishService.updateWithFlavor(dishDTO);
         return Result.success();

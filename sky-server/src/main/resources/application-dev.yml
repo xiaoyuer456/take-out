@@ -11,6 +11,11 @@ sky:
     access-key-id: LTAI5tD69etTzF2NCa48jxNa
     access-key-secret: your-access-key-secret
     bucket-name: yuer-java-ai
+  redis:
+    host: localhost
+    port: 6379
+    password: ""
+    database: 10
 
 
 
