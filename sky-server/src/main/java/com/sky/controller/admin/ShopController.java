@@ -18,11 +18,8 @@ public class ShopController {
 
     public static final String KEY = "SHOP_STATUS";
 
-
     @Autowired
     private RedisTemplate redisTemplate;
-
-
 
     /**
      * 设置营业状态
