@@ -80,4 +80,11 @@ public interface OrderMapper {
      */
      Double sumByMap(Map map);
 
+     /**
+      * 统计订单表中的订单数量
+      * @param map
+      * @return
+      */
+     Integer countByMap(Map map);
+
 }
