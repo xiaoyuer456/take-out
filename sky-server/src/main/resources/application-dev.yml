@@ -24,8 +24,8 @@ sky:
     #privateKeyFilePath: C:\software\apiclient_key.pem
     apiV3Key: CZBK51236435wxpay435434323FFDuv3
     #weChatPayCertFilePat: C:\software\wechatpay_166D96F876F45C7D07CE98952A96EC980368ACFC.pem
-    notifyUrl: http://519a7303.r28.cpolar.top/notify/paySuccess
-    refundNotifyUrl: http://519a7303.r28.cpolar.top/notify/refundSuccess
+    notifyUrl: http://3e4f567.r28.cpolar.top/notify/paySuccess
+    refundNotifyUrl: http://3e4f567.r28.cpolar.top/notify/refundSuccess
 
 
 
