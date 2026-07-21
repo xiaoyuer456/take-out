@@ -104,7 +104,7 @@ public class ReportController {
      */
     @GetMapping("/export")
     @ApiOperation(value = "导出数据")
-    public void export(HttpServletResponse response ) {
+    public void export(HttpServletResponse  response) {
         reportService.exportBusinessData(response);
     }
 
