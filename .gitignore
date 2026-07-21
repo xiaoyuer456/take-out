@@ -4,3 +4,31 @@
 *.class
 *Test.java
 **/test/
+*.log
+*.log.*
+*.db
+**/.DS_Store
+**/Thumbs.db
+*.bak
+*.swp
+*.tmp
+*.jar
+!pom.xml
+
+# 开发环境配置（含密钥，不提交）
+application-dev.yml
+application-*.yml
+
+# 敏感数据替换工具
+.git-filter-secrets.ps1
+.git-replace-keyid.txt
+.git-replacements.txt
+
+# Maven
+**/build/
+.flattened-pom.xml
+
+# 项目编译输出
+/sky-common/target/
+/sky-pojo/target/
+/sky-server/target/
