@@ -16,6 +16,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletResponse;
 import java.time.LocalDate;
 
 /**
@@ -94,5 +96,17 @@ public class ReportController {
         log.info("销量top10：{}到{}", begin, end);
         return Result.success(reportService.getSalesTop10(begin, end));
     }
+
+
+    /**
+     * 导出数据
+     * @param response
+     */
+    @GetMapping("/export")
+    @ApiOperation(value = "导出数据")
+    public void export(HttpServletResponse  response) {
+        reportService.exportBusinessData(response);
+    }
+
 
 }
